@@ -7,7 +7,7 @@ the context needed to work reliably in this repository.
 
 Chama financial management. Demo data only — no real persistence without SHEETS_ENDPOINT secret.
 
-**Live app:** https://hela.streamlit.app  
+**Live app:** https://helaismoney.streamlit.app  
 **Portfolio:** https://gabrielmahia.github.io
 
 ## Structure
